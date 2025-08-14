@@ -14,7 +14,7 @@ with open('models/scaler.pkl', 'rb') as file:
 st.title('Ridge Regression Model Prediction')
 
 # Create input fields for the user to enter data
-st.header('Input Features')
+st.header('Input Features 02')
 Temprature = st.number_input('Temperature (°C)', min_value=-30.0, max_value=80.0, value=20.0)
 RH = st.number_input('Relative Humidity (%)', min_value=0.0, max_value=100.0, value=50.0)
 Ws = st.number_input('Wind Speed (m/s)', min_value=0.0, max_value=30.0, value=5.0)
